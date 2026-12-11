@@ -4,7 +4,7 @@ Octubre 2026 · Uso interno del equipo y Claude Code
 
 Plataforma: Android · Google Play MVP diciembre 2026 Stack: Flutter · Firebase · FastAPI · OpenAI Equipo: Daniela Castillo (líder) · Benjamín Valle · Eduardo Villanueva Marco legal: Ley 21.719 Chile · Privacy by Design
 
-⚠️ Instrucción para Claude Code Este documento es el contexto de arquitectura de AuroraCare. Pégalo al inicio de cada sesión de desarrollo. Toda decisión técnica debe respetar: (1) separación de identidad y datos comportamentales, (2) arquitectura de capas, (3) Riverpod como gestor de estado, (4) dos modos de uso del adulto mayor (seguimiento personal y con cuidador), (5) cumplimiento Ley 21.719. Ningún cambio a capas data/ o domain/ sin revisión de Daniela.
+⚠️ Instrucciones Este documento es el contexto de arquitectura de AuroraCare. Pégalo al inicio de cada sesión de desarrollo. Toda decisión técnica debe respetar: (1) separación de identidad y datos comportamentales, (2) arquitectura de capas, (3) Riverpod como gestor de estado, (4) dos modos de uso del adulto mayor (seguimiento personal y con cuidador), (5) cumplimiento Ley 21.719. Ningún cambio a capas data/ o domain/ sin revisión de Daniela.
 
 1. Visión y propuesta de valor
 

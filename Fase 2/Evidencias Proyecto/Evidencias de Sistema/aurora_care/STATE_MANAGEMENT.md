@@ -130,4 +130,4 @@ ref.read(selectedGameProvider.notifier).state = 'memorice_clasico'; // actualiza
 
 ---
 
-AuroraCare · STATE_MANAGEMENT.md v1.0 · Septiembre 2026 · Daniela Castillo, Benjamín Valle, Eduardo Villanueva · Duoc UC / Dictuc S.A.
+AuroraCare · STATE_MANAGEMENT.md v1.0 · Septiembre 2026 · Daniela Castillo, Benjamín Valle, Eduardo Villanueva · Duoc UC 

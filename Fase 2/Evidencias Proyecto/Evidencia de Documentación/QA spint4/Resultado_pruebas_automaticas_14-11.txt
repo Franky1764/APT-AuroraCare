@@ -1,0 +1,972 @@
+00:00 +0: loading C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart
+00:00 +0: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +1: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +2: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +3: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +4: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +5: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +6: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +7: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +8: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +9: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +10: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +11: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +12: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +13: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +14: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +15: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +16: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +17: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +18: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +19: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +20: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +20: C:/proyectos_flutter/AuroraCare/test/core/constants/app_colors_contrast_test.dart: contraste ÔÇö Aurora accent sobre background >= 3.0:1 (excepci├│n conocida de Aurora)
+  excepci├│n conocida: Aurora accent/background = 1.85:1 (pedido 3.0:1)
+00:00 +21: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +22: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +22: C:/proyectos_flutter/AuroraCare/test/core/constants/app_colors_contrast_test.dart: contraste ÔÇö Aurora warning sobre warningBackground >= 3.0:1 (excepci├│n conocida de Aurora)
+  excepci├│n conocida: Aurora warning/warningBackground = 1.78:1 (pedido 3.0:1)
+00:00 +23: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +24: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +25: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +26: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +27: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +28: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +29: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +30: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +31: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +32: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +33: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +34: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +35: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +36: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +37: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +38: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +39: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +40: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +41: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +42: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +43: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +44: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +45: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +46: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +47: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +48: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +49: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +50: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +51: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +52: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +53: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +54: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +55: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +56: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +57: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +58: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +59: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +60: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +61: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +62: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +63: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +64: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +65: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +66: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +67: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +68: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +69: C:/proyectos_flutter/AuroraCare/test/core/audio/background_music_lifecycle_observer_test.dart: pausa la m├║sica al pasar a segundo plano (inactive/paused) y la reanuda al volver, porque estaba sonando antes
+00:00 +70: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: al entrar a una pantalla envuelta en MusicRouteScope, pide su pista
+00:00 +71: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: al entrar a una pantalla envuelta en MusicRouteScope, pide su pista
+00:00 +72: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: al entrar a una pantalla envuelta en MusicRouteScope, pide su pista
+00:01 +73: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: volver a una pantalla ya visitada (pop de lo que se abri├│ arriba) retoma su pista; pedir la misma que ya suena es idempotente
+00:01 +74: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: volver a una pantalla ya visitada (pop de lo que se abri├│ arriba) retoma su pista; pedir la misma que ya suena es idempotente
+00:01 +75: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: volver a una pantalla ya visitada (pop de lo que se abri├│ arriba) retoma su pista; pedir la misma que ya suena es idempotente
+00:01 +76: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: volver a una pantalla ya visitada (pop de lo que se abri├│ arriba) retoma su pista; pedir la misma que ya suena es idempotente
+00:01 +77: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: volver a una pantalla ya visitada (pop de lo que se abri├│ arriba) retoma su pista; pedir la misma que ya suena es idempotente
+00:01 +78: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: volver a una pantalla ya visitada (pop de lo que se abri├│ arriba) retoma su pista; pedir la misma que ya suena es idempotente
+00:01 +79: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: volver a una pantalla ya visitada (pop de lo que se abri├│ arriba) retoma su pista; pedir la misma que ya suena es idempotente
+00:01 +80: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: si algo detuvo la m├║sica (como GameShell al entrar a un juego), volver al men├║ la retoma de verdad
+00:01 +81: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: al salir de una pantalla con otra pista (como la sesi├│n de respiraci├│n), vuelve musica_menu de inmediato, sin depender de qu├® pantalla quede debajo
+00:01 +82: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: con "M├║sica de fondo" desactivada, no se pide ninguna pista
+00:01 +83: C:/proyectos_flutter/AuroraCare/test/core/audio/music_route_scope_test.dart: sin una sesi├│n de adulto mayor activa, no se pide ninguna pista (evita que el cierre de sesi├│n la vuelva a encender)
+00:02 +84: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +85: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +86: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +87: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +88: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +89: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +90: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +91: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +92: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +93: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +94: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +95: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +96: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +97: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +98: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +99: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +100: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +101: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +102: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +103: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +104: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:02 +105: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +106: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +107: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +108: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +109: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +110: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +111: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +112: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +113: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:03 +114: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +115: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +116: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +117: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +118: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +119: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +120: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +121: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +122: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +123: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +124: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +125: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +126: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +127: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +128: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +129: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +130: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +131: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +132: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +133: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +134: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +135: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +136: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +137: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +138: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +139: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +140: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +141: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +142: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +143: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +144: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:04 +145: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:05 +146: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:05 +147: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:05 +148: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:05 +149: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:05 +150: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: default links navigate welcome, role, login and password recovery
+00:05 +151: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +152: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +153: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +154: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +155: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +156: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +157: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +158: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +159: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +160: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +161: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +162: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +163: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +164: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +165: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +166: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +167: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +168: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +169: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +170: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +171: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +172: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:05 +173: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:06 +174: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:06 +175: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:06 +176: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:06 +177: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:06 +178: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:06 +179: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: login and logout reset the stack and prevent anonymous access to home
+00:06 +180: C:/proyectos_flutter/AuroraCare/test/domain/entities/caregiver_invite_test.dart: InviteStatus tiene exactamente active, redeemed y expired
+00:06 +181: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:06 +182: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:06 +183: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:06 +184: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +185: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +186: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +187: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +188: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +189: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +190: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +191: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +192: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: registration requires disclaimer and mode before entering home
+00:07 +193: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: unknown route offers a safe return to the start
+00:07 +194: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: unknown route offers a safe return to the start
+00:07 +195: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: unknown route offers a safe return to the start
+00:07 +196: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: authenticated caregiver has its own start and real logout route
+00:07 +197: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: authenticated caregiver has its own start and real logout route
+00:07 +198: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: authenticated caregiver has its own start and real logout route
+00:07 +199: C:/proyectos_flutter/AuroraCare/test/core/router/app_router_test.dart: authenticated caregiver has its own start and real logout route
+00:08 +200: C:/proyectos_flutter/AuroraCare/test/domain/usecases/evaluate_phone_swipe_test.dart: distance and direction determine the gesture without a speed requirement
+00:08 +201: C:/proyectos_flutter/AuroraCare/test/domain/usecases/finish_session_test.dart: list and zoom sessions are saved without entering cognitive scoring
+00:08 +202: C:/proyectos_flutter/AuroraCare/test/domain/usecases/finish_session_test.dart: drag practice is saved without requesting a cognitive score
+00:08 +203: C:/proyectos_flutter/AuroraCare/test/domain/usecases/finish_session_test.dart: swipe sessions are saved without scoring or reaction-time substitution
+00:08 +204: C:/proyectos_flutter/AuroraCare/test/domain/usecases/finish_session_test.dart: phone practice is saved without requesting an unrelated cognitive score
+00:08 +205: C:/proyectos_flutter/AuroraCare/test/domain/usecases/finish_session_test.dart: persists real score with provenance and excludes old fake scores
+00:08 +206: C:/proyectos_flutter/AuroraCare/test/domain/usecases/finish_session_test.dart: keeps raw metrics when analysis fails without inventing a score
+00:08 +207: C:/proyectos_flutter/AuroraCare/test/domain/usecases/get_active_caregiver_invite_test.dart: devuelve null si no hay invitaci├│n activa
+00:08 +208: C:/proyectos_flutter/AuroraCare/test/domain/usecases/get_active_caregiver_invite_test.dart: devuelve la invitaci├│n activa existente, sin crear una nueva
+00:09 +209: C:/proyectos_flutter/AuroraCare/test/domain/usecases/watch_caregiver_invite_test.dart: call() emite los estados que reporta el repositorio
+00:09 +210: C:/proyectos_flutter/AuroraCare/test/domain/usecases/watch_caregiver_invite_test.dart: solo escucha el token pedido, no otros
+00:09 +211: C:/proyectos_flutter/AuroraCare/test/main_theme_rebuild_test.dart: cambiar de tema actualiza los colores en pantalla sin perder la navegaci├│n
+00:10 +212: C:/proyectos_flutter/AuroraCare/test/main_theme_rebuild_test.dart: cambiar de tema actualiza los colores en pantalla sin perder la navegaci├│n
+00:10 +213: C:/proyectos_flutter/AuroraCare/test/main_theme_rebuild_test.dart: cambiar de tema actualiza los colores en pantalla sin perder la navegaci├│n
+00:10 +214: C:/proyectos_flutter/AuroraCare/test/main_theme_rebuild_test.dart: cambiar de tema actualiza los colores en pantalla sin perder la navegaci├│n
+00:10 +215: C:/proyectos_flutter/AuroraCare/test/main_theme_rebuild_test.dart: cambiar de tema actualiza los colores en pantalla sin perder la navegaci├│n
+00:11 +216: C:/proyectos_flutter/AuroraCare/test/presentation/auth/caregiver/caregiver_auth_test.dart: caregiver login waits for real confirmation
+00:11 +217: C:/proyectos_flutter/AuroraCare/test/presentation/auth/caregiver/caregiver_auth_test.dart: caregiver login waits for real confirmation
+00:11 +218: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/login_screen_test.dart: LoginScreen renderiza los campos y los elementos interactivos
+00:11 +219: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/login_screen_test.dart: LoginScreen renderiza los campos y los elementos interactivos
+00:12 +220: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/login_screen_test.dart: LoginScreen renderiza los campos y los elementos interactivos
+00:12 +221: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/login_screen_test.dart: LoginScreen renderiza los campos y los elementos interactivos
+00:12 +222: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/login_screen_test.dart: LoginScreen renderiza los campos y los elementos interactivos
+00:12 +223: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/login_screen_test.dart: LoginScreen renderiza los campos y los elementos interactivos
+00:12 +224: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:12 +225: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:12 +226: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:12 +227: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:12 +228: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:12 +229: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:13 +230: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:13 +231: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:13 +232: C:/proyectos_flutter/AuroraCare/test/presentation/auth/elder/register_screen_test.dart: RegisterScreen renderiza los campos y el bot├│n
+00:13 +233: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_complete_screen_test.dart: muestra el texto de cierre y el bot├│n "Volver al inicio"
+00:13 +234: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_complete_screen_test.dart: muestra el texto de cierre y el bot├│n "Volver al inicio"
+00:13 +235: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_complete_screen_test.dart: muestra el texto de cierre y el bot├│n "Volver al inicio"
+00:14 +236: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_complete_screen_test.dart: muestra el texto de cierre y el bot├│n "Volver al inicio"
+00:14 +237: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_complete_screen_test.dart: muestra el texto de cierre y el bot├│n "Volver al inicio"
+00:14 +238: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:14 +239: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:14 +240: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:14 +241: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:14 +242: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:14 +243: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:14 +244: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:15 +245: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_duration_screen_test.dart: muestra las 3 opciones de duraci├│n, con "5 minutos" preseleccionada cuando no hay preferencia guardada
+00:15 +246: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +247: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +248: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +249: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +250: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +251: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +252: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +253: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:15 +254: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +255: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +256: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +257: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +258: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +259: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +260: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +261: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +262: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +263: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +264: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +265: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +266: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +267: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +268: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +269: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: gu├¡a el ciclo: inhalar al inicio, sostener a los 4 s y exhalar a los 5 s
+00:16 +270: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: existe el bot├│n "Salir" y cierra la pantalla al tocarlo
+00:16 +271: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: al terminar el tiempo aparece la pantalla de cierre, se llama onSessionCompleted y no existe ning├║n puntaje
+00:16 +272: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: al terminar el tiempo aparece la pantalla de cierre, se llama onSessionCompleted y no existe ning├║n puntaje
+00:16 +273: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: al terminar el tiempo aparece la pantalla de cierre, se llama onSessionCompleted y no existe ning├║n puntaje
+00:16 +274: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: al terminar el tiempo aparece la pantalla de cierre, se llama onSessionCompleted y no existe ning├║n puntaje
+00:16 +275: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: al terminar el tiempo aparece la pantalla de cierre, se llama onSessionCompleted y no existe ning├║n puntaje
+00:16 +276: C:/proyectos_flutter/AuroraCare/test/presentation/breathing/breathing_session_screen_test.dart: al terminar el tiempo aparece la pantalla de cierre, se llama onSessionCompleted y no existe ning├║n puntaje
+00:17 +277: C:/proyectos_flutter/AuroraCare/test/presentation/caregiver_dashboard/shared_practice_card_test.dart: muestra actividad y resultado desde una pr├íctica sin tendencia
+00:17 +278: C:/proyectos_flutter/AuroraCare/test/presentation/caregiver_dashboard/shared_practice_card_test.dart: muestra actividad y resultado desde una pr├íctica sin tendencia
+00:18 +279: C:/proyectos_flutter/AuroraCare/test/presentation/caregiver_dashboard/shared_practice_card_test.dart: muestra actividad y resultado desde una pr├íctica sin tendencia
+00:18 +280: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:18 +281: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:18 +282: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:18 +283: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:18 +284: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:18 +285: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:19 +286: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:19 +287: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:19 +288: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:19 +289: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:19 +290: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:19 +291: C:/proyectos_flutter/AuroraCare/test/presentation/challenges/daily_challenge_calendar_test.dart: el calendario abre el resultado del d├¡a seleccionado
+00:19 +292: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/atencion_screens_test.dart: Contador de objetos al acertar dice "┬íMuy bien, Rosa!" y cu├íntas eran
+00:19 +293: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:19 +294: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:19 +295: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:19 +296: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:19 +297: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:20 +298: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:20 +299: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:20 +300: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:20 +301: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:20 +302: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/contador_objetos/contador_objetos_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:20 +303: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +304: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +305: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +306: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +307: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +308: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +309: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +310: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +311: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:20 +312: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: muestra los 4 colores con su nombre
+00:21 +313: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: con sonidos activados, cada color revelado suena la nota de ese color (secuenciaNota, ligada al color)
+00:21 +314: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: con sonidos activados, cada color revelado suena la nota de ese color (secuenciaNota, ligada al color)
+00:21 +315: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: con sonidos activados, cada color revelado suena la nota de ese color (secuenciaNota, ligada al color)
+00:22 +316: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: con sonidos activados, cada color revelado suena la nota de ese color (secuenciaNota, ligada al color)
+00:22 +317: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: sin nombre dice solo "┬íMuy bien!"
+00:22 +318: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/toca_correcto/toca_correcto_sound_test.dart: con sonidos activados, tocar el objetivo suena acierto_1
+00:22 +319: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/toca_correcto/toca_correcto_sound_test.dart: con sonidos activados, tocar el objetivo suena acierto_1
+00:22 +320: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/toca_correcto/toca_correcto_sound_test.dart: con sonidos activados, tocar el objetivo suena acierto_1
+00:22 +321: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/toca_correcto/toca_correcto_sound_test.dart: con sonidos activados, tocar el objetivo suena acierto_1
+00:22 +322: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/toca_correcto/toca_correcto_sound_test.dart: con sonidos activados, tocar el objetivo suena acierto_1
+00:22 +323: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/toca_correcto/toca_correcto_sound_test.dart: con sonidos activados, tocar el objetivo suena acierto_1
+00:23 +324: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_screen_test.dart: al terminar celebra y despu├®s entrega las m├®tricas
+00:23 +325: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:23 +326: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:23 +327: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:23 +328: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:23 +329: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:23 +330: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:23 +331: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:24 +332: C:/proyectos_flutter/AuroraCare/test/presentation/games/atencion/secuencias_colores/secuencias_colores_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡
+00:24 +333: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_catalog_test.dart: DomainGamesScreen Motricidad lista Trazado guiado y Conecta los puntos
+00:24 +334: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_catalog_test.dart: DomainGamesScreen Motricidad lista Trazado guiado y Conecta los puntos
+00:24 +335: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_catalog_test.dart: DomainGamesScreen Motricidad lista Trazado guiado y Conecta los puntos
+00:24 +336: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_catalog_test.dart: DomainGamesScreen Motricidad lista Trazado guiado y Conecta los puntos
+00:24 +337: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_catalog_test.dart: DomainGamesScreen Motricidad lista Trazado guiado y Conecta los puntos
+00:24 +338: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_catalog_test.dart: DomainGamesScreen Motricidad lista Trazado guiado y Conecta los puntos
+00:24 +339: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_catalog_test.dart: DomainGamesScreen Motricidad lista Trazado guiado y Conecta los puntos
+00:25 +340: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +341: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +342: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +343: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +344: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +345: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +346: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +347: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +348: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +349: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +350: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +351: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +352: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +353: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +354: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:25 +355: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: return home closes all intermediate practice screens
+00:26 +356: C:/proyectos_flutter/AuroraCare/test/presentation/games/game_result_screen_test.dart: attention card uses seconds and explains its average inside the modal
+00:26 +357: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_demo_test.dart: en 360x640: se construye sin overflow
+00:26 +358: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_demo_test.dart: en 360x640: se construye sin overflow
+00:27 +359: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +360: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +361: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +362: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +363: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +364: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +365: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +366: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +367: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:27 +368: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: nivel F├ícil muestra 12 cartas (6 pares)
+00:28 +369: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: la vista previa (que voltea todas las cartas autom├íticamente) no reproduce ning├║n sonido
+00:28 +370: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: la vista previa (que voltea todas las cartas autom├íticamente) no reproduce ning├║n sonido
+00:28 +371: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: la vista previa (que voltea todas las cartas autom├íticamente) no reproduce ning├║n sonido
+00:28 +372: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_controller_test.dart: termina tras 8 rondas jugadas aunque no se llegue a 5 correctas
+00:28 +373: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_controller_test.dart: termina tras 8 rondas jugadas aunque no se llegue a 5 correctas
+00:28 +374: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: con sonidos activados, voltear una carta suena carta_voltear
+00:29 +375: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_controller_test.dart: reanudar() reinicia la secuencia desde el paso 0 (no sigue donde qued├│ al pausar)
+00:29 +376: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:29 +377: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:29 +378: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:29 +379: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:29 +380: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:29 +381: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:29 +382: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:29 +383: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: en 360x640: se construye sin overflow
+00:30 +384: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: el indicador de pares encontrados avanza solo al acertar un par y no cambia al fallar
+00:30 +385: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: el indicador de pares encontrados avanza solo al acertar un par y no cambia al fallar
+00:30 +386: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: el indicador de pares encontrados avanza solo al acertar un par y no cambia al fallar
+00:30 +387: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_demo_test.dart: con textScale 1,3 no hay overflow
+00:30 +388: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: un toque ignorado (carta ya volteada) no suena, aunque el onTap se dispare
+00:30 +389: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: un toque ignorado (carta ya volteada) no suena, aunque el onTap se dispare
+00:30 +390: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: un toque ignorado (carta ya volteada) no suena, aunque el onTap se dispare
+00:30 +391: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: un toque ignorado (carta ya volteada) no suena, aunque el onTap se dispare
+00:30 +392: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: un toque ignorado (carta ya volteada) no suena, aunque el onTap se dispare
+00:30 +393: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: al acertar un par, el banner muestra el check verde con el mensaje correcto, y se limpia reci├®n al tocar la primera carta del siguiente intento
+00:30 +394: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_sound_test.dart: un toque ignorado durante el bloqueo (tablero mostrando un error) no suena
+00:30 +395: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: muestra las 6 im├ígenes del panel de respuesta
+00:31 +396: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: muestra las 6 im├ígenes del panel de respuesta
+00:31 +397: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: muestra las 6 im├ígenes del panel de respuesta
+00:31 +398: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: muestra las 6 im├ígenes del panel de respuesta
+00:31 +399: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: muestra las 6 im├ígenes del panel de respuesta
+00:31 +400: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: muestra las 6 im├ígenes del panel de respuesta
+00:31 +401: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: muestra las 6 im├ígenes del panel de respuesta
+00:32 +402: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +403: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +404: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +405: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +406: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +407: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +408: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +409: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:32 +410: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:33 +411: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:33 +412: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:33 +413: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:33 +414: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:33 +415: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: con sonidos activados, cada paso resaltado durante el revelado suena la nota de su imagen (secuenciaNota, ligada a la imagen)
+00:33 +416: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: al terminar por el tope de 8 rondas sin llegar a 5 aciertos, el mensaje final es positivo, sin hablar de fracaso ni mostrar el conteo de rondas jugadas
+00:33 +417: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: al terminar por el tope de 8 rondas sin llegar a 5 aciertos, el mensaje final es positivo, sin hablar de fracaso ni mostrar el conteo de rondas jugadas
+00:33 +418: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: tocar un elemento (sin completar la ronda) suena la nota del elemento tocado
+00:33 +419: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: tocar un elemento (sin completar la ronda) suena la nota del elemento tocado
+00:33 +420: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: el tama├▒o de las cartas en Avanzado no cambia antes y despu├®s de resolver el primer par (la franja del bot├│n/banner no cambia de alto)
+00:33 +421: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: el tama├▒o de las cartas en Avanzado no cambia antes y despu├®s de resolver el primer par (la franja del bot├│n/banner no cambia de alto)
+00:34 +422: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: el tama├▒o de las cartas en Avanzado no cambia antes y despu├®s de resolver el primer par (la franja del bot├│n/banner no cambia de alto)
+00:34 +423: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: el tama├▒o de las cartas en Avanzado no cambia antes y despu├®s de resolver el primer par (la franja del bot├│n/banner no cambia de alto)
+00:34 +424: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +425: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +426: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +427: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +428: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +429: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +430: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +431: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +432: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_sound_test.dart: la racha de aciertos (rondas) sube hasta acierto_5 y se queda ah├¡, y un error la reinicia
+00:34 +433: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: sin sesi├│n iniciada, no muestra la funci├│n
+00:35 +434: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: sin sesi├│n iniciada, no muestra la funci├│n
+00:35 +435: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: sin sesi├│n iniciada, no muestra la funci├│n
+00:35 +436: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: sin sesi├│n iniciada, no muestra la funci├│n
+00:35 +437: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: sin sesi├│n iniciada, no muestra la funci├│n
+00:35 +438: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: sin sesi├│n iniciada, no muestra la funci├│n
+00:35 +439: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: sin sesi├│n iniciada, no muestra la funci├│n
+00:35 +440: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: en 360x640 con textScale 1.3: el banner de acierto y de error no se recortan
+00:35 +441: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: en 360x640 con textScale 1.3: el banner de acierto y de error no se recortan
+00:35 +442: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: en 360x640 con textScale 1.3: el banner de acierto y de error no se recortan
+00:35 +443: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: la primera vez muestra el aviso de privacidad; luego de aceptarlo, no vuelve a aparecer
+00:36 +444: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: la primera vez muestra el aviso de privacidad; luego de aceptarlo, no vuelve a aparecer
+00:36 +445: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: la primera vez muestra el aviso de privacidad; luego de aceptarlo, no vuelve a aparecer
+00:36 +446: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:36 +447: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:36 +448: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:36 +449: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_entry_screen_test.dart: los botones "Jugar" y "Completar mis recuerdos" no desbordan con textScale 1,3 en 360x640
+00:36 +450: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: "Ver c├│mo se juega" no aparece durante la vista previa, y aparece al terminar (antes del primer volteo)
+00:36 +451: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_secuencias/memorice_secuencias_screen_test.dart: cerrar el di├ílogo con el bot├│n atr├ís tambi├®n reanuda (no queda pausado para siempre)
+00:36 +452: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/memorice_clasico/memorice_clasico_screen_test.dart: la cuenta regresiva de la vista previa se ve, pero el anuncio de accesibilidad no cambia cada segundo (solo al empezar y al terminar)
+00:36 +453: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:36 +454: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +455: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +456: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +457: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +458: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +459: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +460: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +461: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:37 +462: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:38 +463: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:38 +464: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:38 +465: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: muestra las 8 preguntas sugeridas de la categor├¡a
+00:38 +466: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_sound_test.dart: con sonidos activados, guardar una respuesta nueva suena nivel_completado
+00:39 +467: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_sound_test.dart: con sonidos activados, guardar una respuesta nueva suena nivel_completado
+00:39 +468: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_sound_test.dart: con sonidos activados, guardar una respuesta nueva suena nivel_completado
+00:39 +469: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_sound_test.dart: con sonidos activados, guardar una respuesta nueva suena nivel_completado
+00:39 +470: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_sound_test.dart: con sonidos activados, guardar una respuesta nueva suena nivel_completado
+00:39 +471: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_sound_test.dart: con sonidos activados, guardar una respuesta nueva suena nivel_completado
+00:39 +472: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_sound_test.dart: con sonidos activados, guardar una respuesta nueva suena nivel_completado
+00:40 +473: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: escribir en 5 campos y tocar Guardar una sola vez persiste las 5
+00:40 +474: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_screen_test.dart: en 360x640: se construye sin overflow
+00:40 +475: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_screen_test.dart: en 360x640: se construye sin overflow
+00:41 +476: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_screen_test.dart: en 360x640: se construye sin overflow
+00:41 +477: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +478: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +479: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +480: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +481: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +482: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +483: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +484: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +485: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +486: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +487: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +488: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +489: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +490: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +491: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con sonidos activados, elegir la respuesta correcta suena acierto_1
+00:41 +492: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: agregar una pregunta propia la muestra en "Mis propias preguntas"
+00:41 +493: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: agregar una pregunta propia la muestra en "Mis propias preguntas"
+00:41 +494: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: agregar una pregunta propia la muestra en "Mis propias preguntas"
+00:41 +495: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: agregar una pregunta propia la muestra en "Mis propias preguntas"
+00:41 +496: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_fill_screen_test.dart: agregar una pregunta propia la muestra en "Mis propias preguntas"
+00:42 +497: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: la racha de aciertos sube hasta acierto_5 y se queda ah├¡; al terminar (5 de 5), suena resultado_excelente
+00:42 +498: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_screen_test.dart: al responder las 5 preguntas muestra el resultado final sin puntaje num├®rico, con "Jugar otra vez" y "Volver"
+00:42 +499: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: un error suena error_suave y reinicia la racha (vuelve a sonar acierto_1 en el siguiente acierto)
+00:42 +500: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: un error suena error_suave y reinicia la racha (vuelve a sonar acierto_1 en el siguiente acierto)
+00:42 +501: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_screen_test.dart: al elegir la respuesta correcta, el banner muestra el check verde con el mensaje de acierto
+00:42 +502: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +503: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +504: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +505: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +506: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +507: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +508: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +509: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +510: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +511: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +512: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:42 +513: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:43 +514: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: con 3 de 5 (60%) al terminar, suena resultado_bien (no excelente ni ├ínimo)
+00:43 +515: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_screen_test.dart: "Ver c├│mo se juega" se muestra solo en la pregunta 1 sin responder, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar aciertos ni la pregunta actual
+00:43 +516: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: "Jugar otra vez" reinicia la racha: vuelve a sonar acierto_1
+00:43 +517: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/mis_recuerdos/mis_recuerdos_quiz_sound_test.dart: "Jugar otra vez" reinicia la racha: vuelve a sonar acierto_1
+00:43 +518: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:43 +519: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:43 +520: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:43 +521: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:43 +522: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:43 +523: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:44 +524: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:44 +525: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_demo_test.dart: en 360x640: se construye sin overflow
+00:44 +526: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:44 +527: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:44 +528: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:44 +529: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:44 +530: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:44 +531: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +532: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +533: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +534: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +535: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +536: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +537: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +538: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +539: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil: se construye sin overflow en 360x640
+00:45 +540: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:45 +541: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:45 +542: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:45 +543: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:45 +544: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:45 +545: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:45 +546: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:45 +547: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +548: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +549: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +550: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +551: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +552: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +553: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +554: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +555: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +556: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_sound_test.dart: con sonidos activados, acertar suena acierto_1 en la primera racha
+00:46 +557: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: tocar una diferencia la marca como encontrada en ambas grillas y avanza el indicador
+00:46 +558: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: tocar una diferencia la marca como encontrada en ambas grillas y avanza el indicador
+00:46 +559: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:46 +560: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +561: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +562: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +563: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +564: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +565: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +566: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +567: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +568: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel F├ícil en 360x640: sin overflow en ambas fases, con el mismo tama├▒o de la zona inferior
+00:47 +569: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +570: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +571: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +572: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +573: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +574: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +575: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +576: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +577: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +578: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +579: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:48 +580: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:49 +581: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:49 +582: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:49 +583: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:49 +584: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: con sonidos activados, acertar la ronda suena acierto_1
+00:49 +585: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:49 +586: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:49 +587: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:49 +588: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:49 +589: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:49 +590: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:49 +591: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:49 +592: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:50 +593: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:50 +594: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:50 +595: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/shared/memoria_help_dialog_test.dart: el tutorial pausa el reloj hasta cerrar el di├ílogo
+00:50 +596: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: la racha de aciertos sube hasta acierto_5 y se queda ah├¡, y un error la reinicia (vuelve a sonar acierto_1)
+00:50 +597: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: la racha de aciertos sube hasta acierto_5 y se queda ah├¡, y un error la reinicia (vuelve a sonar acierto_1)
+00:50 +598: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: nivel Avanzado en 360x640: el banner de error con el n├║mero de 5 d├¡gitos no provoca overflow
+00:50 +599: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/que_cambio/que_cambio_screen_test.dart: nivel F├ícil en 360x640 con textScale 1.0: el texto del banner (inicial, acierto y error) no se recorta
+00:50 +600: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: un error suena error_suave y reinicia la racha a 0
+00:51 +601: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: un error suena error_suave y reinicia la racha a 0
+00:51 +602: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_sound_test.dart: un error suena error_suave y reinicia la racha a 0
+00:51 +603: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +604: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +605: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +606: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +607: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +608: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +609: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +610: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +611: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +612: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +613: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:51 +614: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:52 +615: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:52 +616: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:52 +617: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: "Ver c├│mo se juega" se muestra en la ronda 1, abre el di├ílogo con la demo, y "Volver al juego" lo cierra sin cambiar el puntaje ni el tiempo de la partida
+00:52 +618: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:52 +619: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:52 +620: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:52 +621: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:52 +622: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:53 +623: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:53 +624: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:53 +625: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:53 +626: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:53 +627: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:54 +628: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:54 +629: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:54 +630: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:54 +631: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:54 +632: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: zoom button support is distinct from two-finger practice with reduced motion
+00:54 +633: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_sound_test.dart: con sonidos activados, lograr el primer pellizco suena acierto_1
+00:54 +634: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_sound_test.dart: con sonidos activados, lograr el primer pellizco suena acierto_1
+00:54 +635: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: auditor├¡a en 360x800 con textScale 1.3: el banner de error (n├║mero de 5 d├¡gitos) no se solapa con los casilleros
+00:54 +636: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: auditor├¡a en 360x800 con textScale 1.3: el banner de error (n├║mero de 5 d├¡gitos) no se solapa con los casilleros
+00:54 +637: C:/proyectos_flutter/AuroraCare/test/presentation/games/memoria/recuerde_numero/recuerde_numero_screen_test.dart: auditor├¡a en 360x800 con textScale 1.3: el banner de error (n├║mero de 5 d├¡gitos) no se solapa con los casilleros
+00:54 +638: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: real two-finger gestures enlarge and restore the image with large text
+00:54 +639: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: real two-finger gestures enlarge and restore the image with large text
+00:54 +640: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: real two-finger gestures enlarge and restore the image with large text
+00:54 +641: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: real two-finger gestures enlarge and restore the image with large text
+00:54 +642: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_sound_test.dart: un gesto con un solo dedo (toque ignorado) no suena ni reinicia la racha
+00:55 +643: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/ampliar_imagen/ampliar_imagen_screen_test.dart: tras tres toques con un dedo aparece el bot├│n de apoyo
+00:55 +644: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +645: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +646: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +647: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +648: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +649: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +650: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +651: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:55 +652: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:56 +653: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:56 +654: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/arrastrar_elementos/arrastrar_elementos_screen_test.dart: hold, drag, retry and complete without intermediate buttons
+00:57 +655: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:57 +656: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:57 +657: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:57 +658: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:57 +659: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:57 +660: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:58 +661: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:58 +662: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:58 +663: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:58 +664: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:58 +665: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_screen_test.dart: scroll, find and use help without inventing manual gestures
+00:58 +666: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: con sonidos desactivados, no suena nada
+00:58 +667: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: con sonidos desactivados, no suena nada
+00:58 +668: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: con sonidos desactivados, no suena nada
+00:58 +669: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: con sonidos desactivados, no suena nada
+00:58 +670: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: con sonidos desactivados, no suena nada
+00:58 +671: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_logic_test.dart: configuraci├│n nombres con art├¡culo
+00:58 +672: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +673: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +674: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +675: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +676: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +677: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +678: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +679: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +680: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +681: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +682: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +683: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +684: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +685: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +686: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +687: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un elemento incorrecto no suena nada
+00:58 +688: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/buscar_en_lista/buscar_en_lista_sound_test.dart: un toque ignorado (├¡ndice fuera de rango) no suena
+00:59 +689: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +690: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +691: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +692: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +693: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +694: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +695: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +696: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +697: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +698: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +699: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +700: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +701: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +702: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +703: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +704: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +705: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +706: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +707: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +708: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +709: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +710: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +711: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +712: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +713: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +714: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +715: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +716: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +717: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +718: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +719: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +720: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +721: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +722: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +723: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+00:59 +724: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/colorear_contorno/colorear_contorno_sound_test.dart: con sonidos activados, cerrar la 1ra figura (intermedia) suena trazado_completo
+01:00 +725: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +726: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +727: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +728: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +729: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +730: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +731: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +732: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:00 +733: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_screen_test.dart: texto grande y pantalla peque├▒a permiten pausa y demostraci├│n
+01:01 +734: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/conecta_puntos/conecta_puntos_sound_test.dart: con sonidos activados, alcanzar un punto (sin cerrar la figura) suena acierto_1
+01:01 +735: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:01 +736: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +737: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +738: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +739: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +740: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +741: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +742: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +743: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +744: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +745: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:02 +746: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:03 +747: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:03 +748: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:03 +749: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: swipe slowly, retry, navigate back and finish explicitly with large text
+01:03 +750: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_sound_test.dart: un "tap" (sin desplazamiento) es un toque ignorado: no suena ni reinicia la racha
+01:03 +751: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: help demonstrates one gesture and records button support separately
+01:03 +752: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: help demonstrates one gesture and records button support separately
+01:03 +753: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: help demonstrates one gesture and records button support separately
+01:03 +754: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: help demonstrates one gesture and records button support separately
+01:03 +755: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/deslizar_imagenes/deslizar_imagenes_screen_test.dart: tras tres intentos cortos aparece el bot├│n de apoyo visible
+01:04 +756: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +757: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +758: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +759: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +760: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +761: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +762: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +763: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +764: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +765: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +766: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +767: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +768: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +769: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +770: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +771: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +772: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +773: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +774: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +775: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +776: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +777: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +778: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +779: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +780: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +781: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:04 +782: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +783: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +784: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +785: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +786: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +787: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +788: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +789: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +790: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +791: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +792: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +793: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +794: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +795: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +796: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +797: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +798: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +799: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +800: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +801: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/toque_preciso/toque_preciso_screen_test.dart: stationary targets, missed taps and manual completion on a small screen
+01:05 +802: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_screen_test.dart: reduced motion offers next, then finish on the final figure
+01:05 +803: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_screen_test.dart: reduced motion offers next, then finish on the final figure
+01:06 +804: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_screen_test.dart: reduced motion offers next, then finish on the final figure
+01:06 +805: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_screen_test.dart: reduced motion offers next, then finish on the final figure
+01:06 +806: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_screen_test.dart: reduced motion offers next, then finish on the final figure
+01:07 +807: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_sound_test.dart: con sonidos activados, completar el trazado suena trazado_completo
+01:07 +808: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/game_shell_sound_test.dart: con sonidos activados, al entrar al juego suena inicio_partida y se detiene la m├║sica
+01:07 +809: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/game_shell_sound_test.dart: con sonidos activados, al entrar al juego suena inicio_partida y se detiene la m├║sica
+01:07 +810: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/status_banner_test.dart: muestra el texto y el ├¡cono recibidos
+01:07 +811: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/status_banner_test.dart: muestra el texto y el ├¡cono recibidos
+01:07 +812: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/status_banner_test.dart: muestra el texto y el ├¡cono recibidos
+01:07 +813: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/status_banner_test.dart: muestra el texto y el ├¡cono recibidos
+01:07 +814: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/game_shell_sound_test.dart: sin perfil activo (sesi├│n sin analizar), al terminar suena resultado_bien
+01:08 +815: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/game_shell_sound_test.dart: sin perfil activo (sesi├│n sin analizar), al terminar suena resultado_bien
+01:08 +816: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/game_shell_sound_test.dart: sin perfil activo (sesi├│n sin analizar), al terminar suena resultado_bien
+01:08 +817: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/game_shell_sound_test.dart: sin perfil activo (sesi├│n sin analizar), al terminar suena resultado_bien
+01:08 +818: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_screen_test.dart: drawing gesture stays on the board instead of scrolling
+01:08 +819: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_sound_test.dart: la demostraci├│n ("Ver c├│mo hacerlo") no suena nada
+01:08 +820: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_sound_test.dart: la demostraci├│n ("Ver c├│mo hacerlo") no suena nada
+01:08 +821: C:/proyectos_flutter/AuroraCare/test/presentation/games/praxias/trazado_guiado/trazado_guiado_sound_test.dart: la demostraci├│n ("Ver c├│mo hacerlo") no suena nada
+01:08 +822: C:/proyectos_flutter/AuroraCare/test/presentation/games/shared/game_shell_sound_test.dart: con un an├ílisis de score 20, al terminar suena resultado_animo
+01:09 +823: C:/proyectos_flutter/AuroraCare/test/presentation/home/home_flow_test.dart: desde Inicio, tocar la tarjeta Respiraci├│n abre la pantalla de duraci├│n (v├¡a buildHomeScreen, no otra instancia de HomeScreen)
+01:10 +824: C:/proyectos_flutter/AuroraCare/test/presentation/home/home_flow_test.dart: desde Inicio, tocar la tarjeta Respiraci├│n abre la pantalla de duraci├│n (v├¡a buildHomeScreen, no otra instancia de HomeScreen)
+01:10 +825: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate el splash aparece mientras la sesi├│n se est├í leyendo
+01:10 +826: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate el splash aparece mientras la sesi├│n se est├í leyendo
+01:10 +827: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate el splash aparece mientras la sesi├│n se est├í leyendo
+01:10 +828: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/medical_disclaimer_screen_test.dart: espera el guardado y evita dobles toques
+01:10 +829: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/medical_disclaimer_screen_test.dart: espera el guardado y evita dobles toques
+01:10 +830: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/medical_disclaimer_screen_test.dart: espera el guardado y evita dobles toques
+01:10 +831: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/medical_disclaimer_screen_test.dart: espera el guardado y evita dobles toques
+01:11 +832: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate con sesi├│n, muestra Home con el nombre de displayName
+01:11 +833: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/medical_disclaimer_screen_test.dart: un fallo conserva la pantalla y permite reintentar
+01:11 +834: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate sesi├│n sin displayName usa la parte del correo antes de @
+01:11 +835: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/medical_disclaimer_screen_test.dart: sin conexi├│n al repositorio no simula aceptaci├│n
+01:11 +836: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate con sesi├│n guardada, tocar el avatar abre ProfileScreen y "Ver mi progreso" abre ProgressScreen
+01:11 +837: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate con sesi├│n guardada, tocar el avatar abre ProfileScreen y "Ver mi progreso" abre ProgressScreen
+01:11 +838: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate con sesi├│n guardada, tocar el avatar abre ProfileScreen y "Ver mi progreso" abre ProgressScreen
+01:11 +839: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate con sesi├│n guardada, tocar el avatar abre ProfileScreen y "Ver mi progreso" abre ProgressScreen
+01:11 +840: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/auth_gate_test.dart: AuthGate con sesi├│n guardada, tocar el avatar abre ProfileScreen y "Ver mi progreso" abre ProgressScreen
+01:12 +841: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +842: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +843: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +844: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +845: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +846: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +847: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +848: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +849: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +850: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +851: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: ModeSelectionScreen renderiza solo los 2 t├¡tulos que quedan
+01:12 +852: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/role_selection_screen_test.dart: RoleSelectionScreen muestra ambos roles y dispara sus callbacks
+01:12 +853: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/role_selection_screen_test.dart: RoleSelectionScreen muestra ambos roles y dispara sus callbacks
+01:12 +854: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/role_selection_screen_test.dart: RoleSelectionScreen muestra ambos roles y dispara sus callbacks
+01:12 +855: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +856: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +857: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +858: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +859: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +860: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +861: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +862: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +863: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +864: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +865: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +866: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +867: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen muestra el logo, el subt├¡tulo y el bot├│n Comenzar
+01:13 +868: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/mode_selection_screen_test.dart: modo confirmado muestra seguimiento pendiente y permite reintentar
+01:13 +869: C:/proyectos_flutter/AuroraCare/test/presentation/onboarding/welcome_screen_test.dart: WelcomeScreen ejecuta onContinue al tocar Comenzar
+01:13 +870: C:/proyectos_flutter/AuroraCare/test/presentation/profile/caregiver_link_screen_test.dart: en 360x640: estado inicial y activo se construyen sin overflow
+01:13 +871: C:/proyectos_flutter/AuroraCare/test/presentation/profile/caregiver_link_screen_test.dart: en 360x640: estado inicial y activo se construyen sin overflow
+01:14 +872: C:/proyectos_flutter/AuroraCare/test/presentation/profile/caregiver_link_screen_test.dart: en 360x640: estado inicial y activo se construyen sin overflow
+01:14 +873: C:/proyectos_flutter/AuroraCare/test/presentation/profile/caregiver_link_screen_test.dart: en 360x640: estado inicial y activo se construyen sin overflow
+01:14 +874: C:/proyectos_flutter/AuroraCare/test/presentation/profile/caregiver_link_screen_test.dart: en 360x640: estado inicial y activo se construyen sin overflow
+01:15 +875: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ProfileScreen en 360x640 con textScale 1.0: sin overflow
+01:15 +876: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ProfileScreen en 360x640 con textScale 1.0: sin overflow
+01:15 +877: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ProfileScreen en 360x640 con textScale 1.0: sin overflow
+01:15 +878: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ProfileScreen en 360x640 con textScale 1.0: sin overflow
+01:15 +879: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ProfileScreen en 360x640 con textScale 1.0: sin overflow
+01:15 +880: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ProfileScreen en 360x640 con textScale 1.0: sin overflow
+01:15 +881: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:15 +882: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:15 +883: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:15 +884: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +885: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +886: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +887: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +888: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +889: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +890: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +891: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +892: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: el avatar elegido se conserva solo para la cuenta activa
+01:16 +893: C:/proyectos_flutter/AuroraCare/test/presentation/profile/theme_selection_screen_test.dart: tocar un tema lo aplica, lo persiste y la pantalla sigue abierta
+01:16 +894: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ProfileScreen en 360x800 con textScale 1.3: sin overflow
+01:16 +895: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: ProfileScreen renderiza el nombre del usuario
+01:16 +896: C:/proyectos_flutter/AuroraCare/test/presentation/profile/theme_selection_screen_test.dart: un id de tema inv├ílido guardado cae a Aurora al construir
+01:16 +897: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_overflow_test.dart: ThemeSelectionScreen en 360x800 con textScale 1.3: sin overflow
+01:16 +898: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar A+ actualiza textScaleProvider a 1.3 y lo guarda
+01:16 +899: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar A+ actualiza textScaleProvider a 1.3 y lo guarda
+01:17 +900: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: un valor de textScale inv├ílido guardado cae a 1.0 al construir
+01:17 +901: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: la fila "Tema" muestra el nombre del tema actual
+01:17 +902: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar la fila "Tema" abre la pantalla de selecci├│n de temas
+01:17 +903: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar la fila "Tema" abre la pantalla de selecci├│n de temas
+01:17 +904: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar la fila "Tema" abre la pantalla de selecci├│n de temas
+01:17 +905: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar la fila "Tema" abre la pantalla de selecci├│n de temas
+01:17 +906: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar la fila "Tema" abre la pantalla de selecci├│n de temas
+01:17 +907: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar la fila "Tema" abre la pantalla de selecci├│n de temas
+01:17 +908: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: tocar la fila "Tema" abre la pantalla de selecci├│n de temas
+01:17 +909: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: un id de tema inv├ílido guardado cae a Aurora al construir
+01:17 +910: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: Sonidos y Notificaciones guardados se muestran al abrir Mi perfil
+01:17 +911: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: Sonidos y Notificaciones guardados se muestran al abrir Mi perfil
+01:17 +912: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: Sonidos y Notificaciones guardados se muestran al abrir Mi perfil
+01:17 +913: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_providers_test.dart: SCORING ┬º4 regression, stable, zeros and calibration
+01:17 +914: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_providers_test.dart: thresholds are classified before rounding
+01:17 +915: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: "M├║sica de fondo" aparece apagada por defecto, independiente de "Sonidos"
+01:17 +916: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: "M├║sica de fondo" aparece apagada por defecto, independiente de "Sonidos"
+01:17 +917: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: "M├║sica de fondo" aparece apagada por defecto, independiente de "Sonidos"
+01:17 +918: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: "M├║sica de fondo" aparece apagada por defecto, independiente de "Sonidos"
+01:17 +919: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: "M├║sica de fondo" aparece apagada por defecto, independiente de "Sonidos"
+01:17 +920: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: activar "M├║sica de fondo" suena musica_menu de inmediato y persiste la preferencia, sin afectar "Sonidos"
+01:18 +921: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:18 +922: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:18 +923: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:18 +924: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:18 +925: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:18 +926: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:18 +927: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:18 +928: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:19 +929: C:/proyectos_flutter/AuroraCare/test/presentation/progress/progress_screen_test.dart: loading, error and retry
+01:19 +930: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +931: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +932: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +933: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +934: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +935: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +936: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +936: C:/proyectos_flutter/AuroraCare/test/presentation/shared_change_usage_mode_test.dart: un error de red conserva el modo anterior
+[AuroraCare] usage-mode stage=save-mode type=StateError
+01:19 +937: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +938: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +939: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +940: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +940: C:/proyectos_flutter/AuroraCare/test/presentation/shared_change_usage_mode_test.dart: cancellation failure preserves mode and profile without confirming save
+[AuroraCare] usage-mode stage=cancel-invitations type=StateError
+01:19 +941: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +942: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +942: C:/proyectos_flutter/AuroraCare/test/presentation/shared_change_usage_mode_test.dart: perfil pendiente conserva el modo confirmado y reintenta sin guardarlo
+[AuroraCare] usage-mode stage=prepare-profile type=UsageModeProfilePending
+01:19 +943: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +943: C:/proyectos_flutter/AuroraCare/test/presentation/shared_change_usage_mode_test.dart: revocaci├│n permanece efectiva si falla el guardado del modo
+[AuroraCare] usage-mode stage=save-mode type=UsageModeSaveAfterRevocationFailed
+01:19 +944: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +944: C:/proyectos_flutter/AuroraCare/test/presentation/shared_change_usage_mode_test.dart: sin sesi├│n no intenta guardar
+[AuroraCare] usage-mode stage=session type=StateError
+01:19 +945: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +945: C:/proyectos_flutter/AuroraCare/test/presentation/shared_change_usage_mode_test.dart: una respuesta tard├¡a no cambia el modo de otra cuenta
+[AuroraCare] usage-mode stage=save-mode type=StateError
+01:19 +946: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +947: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +948: C:/proyectos_flutter/AuroraCare/test/presentation/reports/progress_report_screen_test.dart: historical unscored sessions appear without a fabricated trend
+01:19 +949: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: Cerrar sesi├│n detiene la m├║sica de inmediato
+01:19 +950: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: Cerrar sesi├│n detiene la m├║sica de inmediato
+01:20 +951: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: Cerrar sesi├│n detiene la m├║sica de inmediato
+01:20 +952: C:/proyectos_flutter/AuroraCare/test/presentation/profile/profile_screen_test.dart: si logout() falla, muestra un SnackBar de error y no navega
+01:20 +953: C:/proyectos_flutter/AuroraCare/test/widget_test.dart: AuroraCareApp smoke test: sin sesi├│n guardada arranca en la bienvenida
+01:21 +954: All tests passed!

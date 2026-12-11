@@ -1,389 +1,244 @@
-# AuroraCare — ARCHITECTURE.md — Documento Maestro de Arquitectura v2.4
+# AuroraCare — USER_FLOWS.md
 
-Octubre 2026 · Uso interno del equipo y Claude Code
+**Flujos de usuario del MVP** · v2.0 · Diciembre 2026 · Referencia de comportamiento real de la aplicación
 
-**Plataforma:** Android · Google Play MVP diciembre 2026
-**Stack:** Flutter · Firebase · FastAPI · OpenAI
-**Equipo:** Daniela Castillo (líder) · Benjamín Valle · Eduardo Villanueva
-**Marco legal:** Ley 21.719 Chile · Privacy by Design
-
-> ⚠️ **Instrucción para Claude Code**
-> Este documento es el contexto de arquitectura de AuroraCare. Pégalo al inicio de cada sesión de desarrollo. Toda decisión técnica debe respetar: (1) separación de identidad y datos comportamentales, (2) arquitectura de capas, (3) Riverpod como gestor de estado, (4) dos modos de uso del adulto mayor (seguimiento personal y con cuidador), (5) cumplimiento Ley 21.719. Ningún cambio a capas `data/` o `domain/` sin revisión de Daniela.
-
----
-
-## 1. Visión y propuesta de valor
-
-AuroraCare es una aplicación móvil Android de estimulación cognitiva para personas mayores. El adulto mayor decide cómo usarla: seguimiento personal de su propio progreso o, además, vinculación con un cuidador. No emite diagnósticos médicos y no vincula la identidad del usuario a sus datos de comportamiento.
-
-| | |
-| --- | --- |
-| **Problema** | El deterioro cognitivo en adultos mayores se detecta tarde. Las familias no tienen herramientas accesibles de seguimiento preventivo. Y los adultos mayores no tienen herramientas de estimulación cognitiva diseñadas para su contexto. |
-| **Solución** | Estimulación cognitiva en dominios clave (memoria, atención, motricidad) + seguimiento de tendencias + reporte exportable para el médico + dashboard opcional para cuidador. |
-| **No es** | Un dispositivo médico. No diagnostica. No reemplaza al médico ni al psicólogo. Es una herramienta de bienestar, estimulación y acompañamiento cognitivo. |
-| **Usuario 1** | Adulto mayor — Android gama media-baja. Puede usarla solo o asistido en talleres y clubes. |
-| **Usuario 2** | Cuidador — accede solo si el adulto mayor lo vincula. Ve señales interpretadas, no datos crudos. |
-| **Entrega** | Google Play Store — MVP funcional y publicado, diciembre 2026. |
-| **Destino** | Transferencia tecnológica a la Municipalidad de Huechuraba (DIDECO), con proyección de expansión a otras municipalidades. |
+> **Qué cambió respecto de la v1.1**
+> Esta versión describe la aplicación tal como está construida en el repositorio de desarrollo (rama principal, diciembre 2026), no el diseño previo a Figma. La numeración F1 a F11 se mantiene. Los cambios más importantes:
+> - Son **15 juegos** en tres áreas (Memoria 4, Atención 3, Motricidad 8), más la actividad **Mis recuerdos**. La v1.1 hablaba de 9 juegos.
+> - Hay una **selección de rol** (adulto mayor o cuidador) antes del registro.
+> - Se agregan el **desafío del día con racha**, el **reporte de progreso en PDF** y los **avisos** al adulto mayor y al cuidador.
+> - El vínculo QR es real: el código sirve una sola vez y vence en 10 minutos.
+> - Los derechos ARCO se ejercen desde **Mis datos y privacidad**; la oposición es retirar el consentimiento de métricas.
+> - La verificación de correo que describía la v1.1 **no está implementada** en la app y se retira de F1.
 
 ---
 
-## 2. Modos de uso — decisión del adulto mayor
+# 0. MAPA GENERAL DE FLUJOS
 
-El adulto mayor elige su modo de uso después de registrarse y puede cambiarlo en cualquier momento. El consentimiento es granular — cada modo activa solo los datos que requiere. Mientras no elige, `currentMode` vale 0.
-
-| Modo | Descripción | Datos que se generan |
+| Flujo | Descripción | Responsable |
 | --- | --- | --- |
-| **Seguimiento personal** (valor interno 2) | Registra las métricas de sus sesiones para que vea su propio progreso y sus tendencias en el tiempo. Sin cuidador. | UUID anónimo + métricas de sesión en Firestore. Requiere consentimiento explícito. |
-| **Con cuidador** (valor interno 3) | Todo lo del seguimiento personal más vinculación QR con un cuidador que recibe señales de tendencia. | UUID + métricas + alertas en Firestore. Consentimiento granular en dos pasos. |
-
-No existe un modo de uso sin registro de métricas: el antiguo "Modo 1" (estimulación libre) se eliminó (ver §12, punto 8). Los valores internos 2 y 3 se mantienen para no migrar datos ni código ya probado; en pantallas y documentos se usan los nombres.
-
-> 🔑 **Regla de oro de los modos**
-> Solo el adulto mayor puede iniciar el cambio de modo y el vínculo con el cuidador. El cuidador nunca puede solicitar acceso. El adulto mayor puede desvincularse en cualquier momento desde la app.
-
----
-
-## 3. Stack tecnológico
-
-| | |
-| --- | --- |
-| **Flutter 3.x** | Framework principal. Compila a Android nativo. Un solo codebase para el equipo. |
-| **Riverpod 2.x** | Gestión de estado. Inmutable, testeable, explícito. Estándar del equipo — no usar Provider ni Bloc. |
-| **Firebase Auth** | Autenticación. Solo almacena email/UID. Nunca vinculado a métricas cognitivas. |
-| **Cloud Firestore** | Base de datos. Colecciones separadas para identidad y métricas. Guarda el perfil cognitivo anónimo y las sesiones de juego. |
-| **Firebase Analytics** | Analítica de uso anonimizada. Activa siempre. Sin datos identificables ni métricas de sesión. |
-| **Firebase Storage** | Assets de los juegos. Sin datos personales. |
-| **Python 3.11 + FastAPI** | Backend de análisis, sin estado. Recibe métricas anonimizadas y el historial de 28 días que envía el cliente, aplica scoring local, genera reporte con OpenAI. No guarda sesiones ni accede a Firestore. |
-| **OpenAI API** | Solo genera texto interpretable del reporte. NO analiza cognición. La lógica de scoring es 100% local. |
-| **GitHub** | Control de versiones. Repositorio privado (`AuroraCare` — código y documentación técnica de trabajo; `APT-AuroraCare` — documentación académica, nunca mezclados). Ramas por feature, PR obligatorio para merge a main. |
-
-> 🔒 **Regla crítica — OpenAI**
-> OpenAI recibe solo texto plano generado por el scoring local (ej: "Memoria: nivel intermedio, score promedio 68.2, tendencia estable, 8 sesiones registradas"). NUNCA recibe nombre, RUT, UUID ni historial personal. El prompt debe auditarse antes de cada envío.
+| **F1 – Registro adulto mayor** | Rol, cuenta, aviso de bienestar y modo de uso. | Benjamín |
+| **F2 – Inicio de sesión** | Entrar con cuenta existente y recuperar contraseña. | Benjamín |
+| **F3 – Modo de uso** | Elegir o cambiar entre «Jugar y ver mi progreso» y «con cuidador». | Benjamín |
+| **F4 – Sesión de juego** | Elegir área y juego, autorizar métricas, elegir nivel, jugar y ver el resultado. Incluye Mis recuerdos y el desafío del día. | Benjamín, Eduardo y Daniela |
+| **F5 – Respiración guiada** | Elegir duración y completar la pausa. Sin métricas. | Benjamín |
+| **F6 – Ver progreso y reporte personal** | Seguimiento por área de los últimos 28 días y reporte en PDF. | Benjamín |
+| **F7 – Registro del cuidador** | Rol, cuenta e inicio de sesión del cuidador. | Eduardo |
+| **F8 – Vínculo QR** | El adulto mayor genera el código; el cuidador lo escanea. | Daniela y Eduardo |
+| **F9 – Panel del cuidador** | Actividad, historial, calendario, resumen semanal, reporte y avisos. | Eduardo |
+| **F10 – Datos y privacidad (ARCO)** | Consultar, descargar, corregir, retirar el consentimiento, borrar historial y eliminar la cuenta. | Daniela |
+| **F11 – Desvinculación** | Terminar el vínculo, desde el adulto mayor o desde el cuidador. | Daniela |
 
 ---
 
-## 4. Arquitectura de capas — Flutter
+# F1 — REGISTRO DEL ADULTO MAYOR
 
-AuroraCare usa arquitectura en capas estricta. Cada integrante del equipo tiene responsabilidad sobre capas específicas. Mezclar responsabilidades entre capas está prohibido sin revisión de Daniela.
+Cada pantalla tiene una sola acción principal, con letra grande y trato de «usted».
 
-| Capa | Responsabilidad | Responsable |
+| # | Pantalla | Comportamiento |
 | --- | --- | --- |
-| **presentation/** | Pantallas, widgets, controladores Riverpod. Todo lo visual e interactivo. | Benjamín (módulo adulto mayor) · Eduardo (módulo cuidador) |
-| **domain/** | Entidades, casos de uso, interfaces de repositorio. Lógica de negocio pura, sin dependencias externas. | Daniela — revisión obligatoria en todo PR |
-| **data/** | Implementación de repositorios, modelos Firestore, llamadas a FastAPI. | Daniela — revisión obligatoria en todo PR |
-| **core/** | Constantes, tema visual, router, utilidades, manejo de errores centralizado. | Daniela |
+| 1 | **Inicio de la app** | Una pantalla de carga decide el destino según la sesión guardada: sin sesión va a Bienvenida; con sesión retoma donde corresponde. |
+| 2 | **Bienvenida** | Presentación de AuroraCare. Botón para comenzar. |
+| 3 | **Selección de rol** | «Soy adulto mayor» o «Soy cuidador o familiar». Quien elige cuidador sigue por F7. |
+| 4 | **Crear cuenta** | Nombre (cómo quiere que lo llamen), correo y contraseña. La contraseña muestra una lista de requisitos y un medidor de fortaleza. |
+| 5 | **Aviso de bienestar** | «AuroraCare es una herramienta de bienestar, no un dispositivo médico.» Debe aceptarse para continuar. Si no se puede guardar la aceptación, se avisa y se puede reintentar. |
+| 6 | **Selección de modo** | Ver F3. |
+| 7 | **Inicio** | Pantalla principal (ver F4). |
 
-### 4.1 Estructura de carpetas
-
-```
-lib/
-  core/
-    constants/        → colores, strings, rutas de navegación
-    theme/             → tema visual AuroraCare (tipografía, colores, botones)
-    utils/             → helpers, formatters, extensiones
-    errors/            → manejo centralizado de errores y excepciones
-    router/            → GoRouter — navegación declarativa
-
-  data/
-    models/            → UserModel, SessionModel, AlertModel...
-    repositories/      → implementación concreta (FirebaseAuthRepo, FirestoreRepo...)
-    sources/           → firebase_source.dart, api_source.dart
-
-  domain/
-    entities/          → entidades de negocio puras (User, Session, CognitiveScore...)
-    repositories/      → interfaces abstractas (contratos)
-    usecases/          → StartSession, FinishSession, LinkCaregiver, GenerateReport, ExportReport...
-
-  presentation/
-    onboarding/        → welcome, disclaimer médico (F1), selección de modo (F3)
-    auth/
-      elder/           → login (F2), registro (F1) del adulto mayor
-      caregiver/       → registro (F7) y espera del cuidador
-    games/             → los 9 juegos (3 por dominio) y la selección de nivel (F4)
-      shared/          → cascarón común: selector de nivel, tiempo, salida con confirmación, guardado y resultado
-    breathing/         → respiración guiada — sin score (F5)
-    progress/          → progreso personal del adulto mayor (F6)
-    caregiver_dashboard/
-                       → dashboard (F9), vínculo QR (F8)
-    reports/           → reporte exportable para médico
-    privacy/           → ARCO (F10), desvinculación (F11)
-    profile/
-    shared/            → widgets reutilizables, componentes accesibles
-
-  main.dart
-```
-
-**Cascarón de juego.** Cada juego es una `GameDefinition` más un widget que, al terminar, llama a `run.finish(métricas)`. El cascarón (`presentation/games/shared/`) se encarga de elegir el nivel, mostrar el tiempo transcurrido, pedir confirmación al salir, guardar la sesión con `FinishSession`, analizarla y mostrar un resultado siempre positivo, sin score visible. Los juegos no escriben en Firestore ni llaman a FastAPI.
+> **Reglas**
+> - **Contraseña:** largo mínimo y máximo definidos por la política de Firebase, con mayúscula, minúscula y número. El carácter especial es opcional y mejora el medidor. La app valida antes de enviar a Firebase.
+> - **Reapertura:** si el usuario cierra la app a medias, la navegación lo devuelve al paso pendiente (aviso de bienestar o selección de modo). Nadie llega al inicio sin haberlos completado.
+> - **Nombre:** no es el nombre legal. Es cómo la app lo saluda.
+> - **Errores:** correo ya registrado, sin conexión, demasiados intentos y cuenta deshabilitada tienen mensaje propio y en lenguaje simple.
 
 ---
 
-## 5. Módulos del MVP
+# F2 — INICIO DE SESIÓN
 
-### 5.1 Actividades cognitivas — núcleo del MVP
+| # | Pantalla | Comportamiento |
+| --- | --- | --- |
+| 1 | **Inicio de sesión** | Correo y contraseña. Enlace a crear cuenta y a «¿Olvidó su contraseña?». |
+| 2 | **Recuperar contraseña** | Se envía un correo de restablecimiento. Misma pantalla para adulto mayor y cuidador. |
+| 3 | **Destino** | Según rol y estado: cuidador va al panel (F9); adulto mayor retoma aviso de bienestar, selección de modo o inicio. |
 
-**Responsable por dominio:** Benjamín — Memoria · Eduardo — Atención · Daniela — Motricidad.
+---
 
-El MVP incluye **9 juegos, 3 por dominio**. Los tres juegos de un dominio comparten componentes y pesos de scoring, por lo que hay **un score por dominio** (ver SCORING.md v1.1 §2). La persona elige el nivel (Fácil, Intermedio o Avanzado) antes de cada juego; los niveles son configuración del mismo juego, no contenido nuevo.
+# F3 — MODO DE USO
 
-En la interfaz el tercer dominio se muestra como **Motricidad**. La clave interna (API, Firestore, SCORING.md) sigue siendo `praxias`.
+El usuario no ve números de modo. Ve dos opciones:
 
-| Dominio | Juego | Descripción | Métricas capturadas |
+| Modo | Texto en la app | Qué permite |
+| --- | --- | --- |
+| **Personal** (interno 2) | «Jugar y ver mi progreso» | Jugar, ver su progreso y su reporte. |
+| **Con cuidador** (interno 3) | «Jugar, ver mi progreso y conectar con un cuidador» | Lo mismo, y además preparar una invitación para su cuidador (F8). |
+
+- **Cambiar de modo:** Mi perfil › Mi modo de uso.
+- **Volver al modo personal:** la app pregunta «¿Volver al modo personal?» y avisa que conserva todas sus partidas y su progreso, cancela cualquier invitación pendiente y retira el vínculo con el cuidador, si lo hay (ver F11).
+- **Vincular cuidador** solo está disponible en el modo con cuidador. Si se intenta entrar por otra vía, la app regresa al inicio.
+- Si no se puede confirmar el cambio o la desvinculación, el modo actual se mantiene y se puede reintentar.
+
+---
+
+# F4 — SESIÓN DE JUEGO
+
+| # | Pantalla | Comportamiento |
+| --- | --- | --- |
+| 1 | **Inicio** | Saludo «Hola, [nombre]». Tarjeta del **desafío del día**. «Elija su práctica» con tres áreas: Recuerde y asocie (Memoria), Observe y responda (Atención) y Practique con sus manos (Motricidad). También «Respiración» y «Ver mi progreso». |
+| 2 | **Elegir juego** | Cada área muestra sus juegos (catálogo abajo). Motricidad se divide en «Ejercitar mis movimientos» y «Practicar con mi teléfono». |
+| 3 | **Consentimiento de métricas** | La primera vez, antes de la primera práctica, se pide autorización para guardar los resultados. Sin autorización se puede jugar, pero no se guardan resultados. Se puede retirar después (F10). |
+| 4 | **Nivel** | Fácil, Intermedio o Avanzado, a elección de la persona. |
+| 5 | **Demostración y práctica** | Los juegos con demostración la muestran antes de empezar. El usuario juega a su ritmo. |
+| 6 | **Resultado** | Mensaje de ánimo, sin puntaje numérico ni lenguaje clínico. El resultado se guarda localmente y se envía al análisis; si el servidor tarda o falla, el score queda pendiente y se reintenta. |
+
+**Catálogo de juegos (15)**
+
+| Área | Juegos |
+| --- | --- |
+| **Memoria (4)** | Memorice clásico · Memorice de secuencias · ¿Qué cambió? · Recuerde el número |
+| **Atención (3)** | Secuencias de colores · Toca el correcto · Contador de objetos |
+| **Motricidad (8)** | Trazado guiado · Conecta los puntos · Colorear dentro del contorno · Tocar botones e imágenes · Deslizar entre imágenes · Arrastrar a su lugar · Buscar en una lista · Ampliar una imagen |
+
+**Mis recuerdos.** Actividad de Memoria fuera del catálogo con puntaje: la persona crea categorías con sus propias preguntas y respuestas y luego juega a recordarlas. Lo que escribe se guarda solo en el teléfono y no se envía al servidor.
+
+**Desafío del día.** Una meta diaria de práctica con barra de progreso, mensaje al completarla y un calendario de racha. Los avisos de constancia se describen en F9.
+
+> **Reglas**
+> - Las partidas se miden por área, no por juego. Los resultados se comparan solo con el propio historial, con el mismo nivel y dominio, no con otras personas.
+> - Una sola partida no genera ninguna señal; ver SCORING.md.
+> - Ningún resultado se presenta como un diagnóstico.
+
+---
+
+# F5 — RESPIRACIÓN GUIADA
+
+| # | Pantalla | Comportamiento |
+| --- | --- | --- |
+| 1 | **Duración** | «¿Cuánto tiempo quiere respirar?» El usuario elige la duración. |
+| 2 | **Sesión** | Guía animada: inhale suavemente, sostenga un instante, exhale despacio. Muestra el tiempo restante. |
+| 3 | **Cierre** | Mensaje de cierre. «Continúe cuando lo desee.» |
+
+No genera métricas ni usa Firestore.
+
+---
+
+# F6 — PROGRESO Y REPORTE PERSONAL
+
+| # | Pantalla | Comportamiento |
+| --- | --- | --- |
+| 1 | **Mi progreso** | Seguimiento de memoria, atención y motricidad de los últimos 28 días: última partida, nivel y detalle por área. Si no hay prácticas, lo dice. |
+| 2 | **Reporte de mi progreso** | «Su práctica, en un vistazo»: resumen general, actividad por área y resultados por área. El texto del resumen lo redacta el servidor con OpenAI a partir de datos agregados, con un límite de 8 segundos; si no responde, se usa una plantilla local. |
+| 3 | **PDF** | Se puede guardar como PDF y compartir. Al compartir, la persona elige la aplicación y el destinatario. |
+
+Disponible en ambos modos.
+
+---
+
+# F7 — REGISTRO DEL CUIDADOR
+
+| # | Pantalla | Comportamiento |
+| --- | --- | --- |
+| 1 | **Selección de rol** | «Soy cuidador o familiar.» |
+| 2 | **Crear cuenta de cuidador** | Nombre, correo y contraseña, con la misma política de contraseñas. Enlace a iniciar sesión. |
+| 3 | **Inicio de sesión de cuidador** | Correo, contraseña y recuperación de contraseña. |
+| 4 | **Panel** | Entra al panel del cuidador (F9). Sin vínculo, muestra «Aún no tienes a nadie vinculado» y el botón «Escanear código QR». |
+
+---
+
+# F8 — VÍNCULO POR CÓDIGO QR
+
+Solo el adulto mayor inicia el vínculo.
+
+| # | Quién | Pantalla | Comportamiento |
 | --- | --- | --- | --- |
-| **Memoria** | Memorice clásico | Pares de imágenes boca abajo — encontrar los pares | Tiempo total, errores, intentos, tasa de acierto |
-| **Memoria** | Memorice de secuencias | Se muestra una secuencia de imágenes — reproducirla en orden | Errores de orden, tiempo de respuesta, longitud de secuencia |
-| **Memoria** | ¿Qué cambió? | Dos imágenes casi idénticas — identificar las diferencias | Diferencias encontradas, tiempo, omisiones |
-| **Atención** | Secuencias de colores | Replicar secuencia de estímulos visuales en el mismo orden | Tiempo de respuesta, tasa de error, longitud alcanzada |
-| **Atención** | Toca el correcto | Aparecen objetos en pantalla — tocar solo los que cumplen una condición | Aciertos, errores, tiempo de reacción promedio |
-| **Atención** | Contador de objetos | Objetos aparecen brevemente en pantalla — contar cuántos había | Precisión del conteo, tiempo de respuesta |
-| **Motricidad** (`praxias`) | Trazado guiado | Trazar figuras simples con el dedo siguiendo el contorno | Precisión del trazo, tiempo, número de correcciones |
-| **Motricidad** (`praxias`) | Conecta los puntos | Unir puntos numerados en orden para formar una figura | Orden correcto, precisión del trazo, tiempo total |
-| **Motricidad** (`praxias`) | Colorear dentro del contorno | Tocar dentro de una figura sin salirse del borde | Porcentaje dentro del contorno, tiempo, salidas del borde |
-| **Respiración** | Respiración guiada | Animación de expansión/contracción con instrucciones de texto | Sin métricas evaluativas. Solo evento de uso en Analytics. |
+| 1 | Adulto mayor | **Vincular Cuidador** | Mi perfil › Vincular Cuidador (solo en el modo con cuidador). |
+| 2 | Adulto mayor | **Antes de generar el código** | Aviso: quien lo escanee podrá ver cuándo practicó, sus resultados y su reporte de progreso. El código sirve una sola vez y vence en 10 minutos. Se puede desvincular cuando quiera. Generar otro código reemplaza la invitación o el vínculo anterior. Botones: «Aceptar y generar» o «Cancelar». |
+| 3 | Adulto mayor | **Código QR** | Se muestra el QR con el tiempo restante y avisos cuando está por vencer. Opciones: «Cancelar invitación» o «Generar uno nuevo» si venció. |
+| 4 | Cuidador | **Escanear código** | Escanea con la cámara. Si el código venció, se canceló o ya se usó, la app lo dice y se puede volver a escanear. |
+| 5 | Ambos | **Vínculo listo** | El adulto mayor ve su cuidador vinculado; el cuidador ve el panel. Ambos reciben un aviso de «vinculación lista». |
 
-La traducción de estos datos crudos a los componentes comunes de cada dominio está en SCORING.md v1.1 §2.
+> **Reglas de seguridad**
+> - El vencimiento lo fija el servidor, no el cliente.
+> - El código es de un solo uso.
+> - El QR no contiene nombre, correo ni identificadores cognitivos; las rutas de navegación tampoco.
+> - Cada adulto mayor tiene como máximo un vínculo activo.
 
-### 5.2 Sistema de reporte para médico (reemplaza MoCA)
+---
 
-AuroraCare no implementa el MoCA ni ningún instrumento diagnóstico licenciado. En cambio, genera un reporte de tendencias cognitivas exportable que el adulto mayor puede compartir con su médico o psicólogo.
+# F9 — PANEL DEL CUIDADOR
 
-- **Contenido del reporte** — tendencias por dominio (memoria, atención, motricidad) en las últimas 4 semanas, indicando el nivel con el que se calculó cada señal. Para el lector clínico el dominio puede mostrarse como "Motricidad (praxias)".
-- **Formato** — PDF generado localmente en el dispositivo — no se almacena en la nube
-- **Texto interpretable** — generado por OpenAI a partir del scoring local — en lenguaje claro, sin tecnicismos
-- **Disclaimer obligatorio** — el reporte no constituye diagnóstico. Debe ser interpretado por un profesional de la salud
-- **Activación** — disponible en ambos modos
+El cuidador ve señales interpretadas y actividad, no datos crudos ni lo que la persona escribió en Mis recuerdos.
 
-### 5.3 Módulos completos del MVP
-
-| | |
+| Sección | Qué muestra |
 | --- | --- |
-| **Auth + modos** | Registro, login, consentimiento de métricas explícito antes de la primera sesión, selección y cambio de modo (Seguimiento personal o Con cuidador) en cualquier momento. |
-| **Juegos cognitivos** | 9 juegos, 3 por dominio: Memoria (Memorice clásico, Memorice de secuencias, ¿Qué cambió?), Atención (Secuencias de colores, Toca el correcto, Contador de objetos) y Motricidad (Trazado guiado, Conecta los puntos, Colorear dentro del contorno). Nivel Fácil, Intermedio o Avanzado elegido por la persona. Cada sesión captura métricas. |
-| **Respiración guiada** | Módulo de bienestar. Sin métricas evaluativas. |
-| **Progreso personal** | Visualización de tendencias propias del adulto mayor. |
-| **Reporte exportable** | PDF local con tendencias interpretadas. Para compartir con médico. |
-| **Dashboard cuidador** | Señales de tendencia interpretadas. Sin datos crudos. Solo en el modo Con cuidador. |
-| **Vínculo QR** | Iniciado exclusivamente por el adulto mayor. El cuidador no puede solicitar acceso. |
-| **ARCO completo** | Acceso, Rectificación, Cancelación y Oposición. Eliminar cuenta borra UUID y métricas asociadas. |
-| **Disclaimer médico** | Pantalla obligatoria en onboarding. Sin aceptación explícita no hay acceso a la app. |
+| **Actividad reciente** | La última práctica de cada área y cuándo practicó («Practicó ayer», «hace 3 días»). |
+| **Historial** | Últimos 28 días, con días con práctica. |
+| **Calendario** | Días con actividad y días con resultados más bajos, por mes. |
+| **Resumen semanal** | Días con práctica de la semana, prácticas registradas y área más practicada. Se navega por semana. |
+| **Reporte de progreso** | El mismo reporte compartido por la persona, con detalle por área y sugerencias de acompañamiento. |
+| **Avisos** | Ver abajo. |
+| **Configuración** | Familiar vinculado, notificaciones, recordatorios diarios, tema de colores, ayuda y soporte, cerrar sesión. Perfil con foto o avatar. |
 
-> ⛔ **Fuera del MVP — v1.1 o posterior**
-> Lenguaje cognitivo · Múltiples cuidadores simultáneos · Panel web del cuidador · Gamificación y logros · Integración con sistema de salud · Citas médicas · MoCA u otros instrumentos diagnósticos licenciados · Versión iOS · Recuperación del UUID anónimo entre dispositivos (hoy el UUID queda atado al dispositivo) · Reintento automático del análisis de sesiones jugadas sin conexión.
+**Avisos al cuidador.** Se generan en el teléfono, sin servidor de notificaciones:
+- **Nuevo progreso:** el familiar registró una práctica.
+- **Nueva área:** primera práctica en un área desde el vínculo.
+- **Atención:** un área queda en «revisar» en **dos evaluaciones seguidas de días distintos**. Una sola evaluación no avisa.
+- **Racha:** cinco días seguidos con práctica.
+- **Vinculación lista** y **vínculo finalizado**.
+- A las 19:00, con la app cerrada: recordatorio diario (opcional), «Hace unos días que no practica» (tres días sin prácticas nuevas) y resumen semanal del domingo.
+
+El permiso de notificaciones se pide la primera vez que el cuidador entra al panel.
+
+**Avisos al adulto mayor** (configurables en Mi perfil › Notificaciones): sugerencia de área a las 16:00 si hoy no practicó, felicitación por constancia a las 20:00 (3, 5, 7, 14, 21 y 28 días seguidos) y resumen de la semana el domingo a las 18:00. Sin puntajes.
 
 ---
 
-## 6. Privacidad por diseño — reglas absolutas
+# F10 — DATOS Y PRIVACIDAD (DERECHOS ARCO)
 
-> 🔒 **Ley 21.719 — Vigente desde diciembre 2026**
-> AuroraCare cumple la Ley 21.719 desde el primer commit. Estas reglas no son opcionales ni negociables. Ningún cambio a la arquitectura de privacidad sin revisión y aprobación de Daniela.
+Acceso: Mi perfil › Mis datos y privacidad («Usted decide sobre sus datos»). Responsable de privacidad: Daniela Castillo Gallegos.
 
-| | |
+| Derecho | Cómo se ejerce en la app |
 | --- | --- |
-| **Identidad separada** | Firebase Auth maneja identidad (email, UID). Firestore maneja comportamiento (métricas). NUNCA en el mismo documento ni colección. |
-| **UUID anónimo** | Al elegir su modo (Seguimiento personal o Con cuidador) se genera un UUID local en el dispositivo. Es el único vínculo entre sesiones. No se almacena nombre ni email en Firestore. |
-| **Firebase Analytics** | Activo siempre. Solo registra eventos agregados (módulo abierto, sesión iniciada). Sin UUID, sin métricas de sesión, sin identificación posible. |
-| **Consentimiento granular** | Seguimiento personal: consentimiento de métricas, registrado de forma explícita antes de la primera sesión. Con cuidador: consentimiento de métricas + consentimiento de vínculo con cuidador. Dos pasos independientes. |
-| **Cifrado en tránsito** | Toda comunicación Flutter ↔ Firebase y Flutter ↔ FastAPI usa HTTPS/TLS. Sin excepciones. |
-| **Reporte local** | Los reportes PDF se generan en el dispositivo. No se almacenan en la nube ni se envían a servidores. |
-| **Derechos ARCO** | Flujo completo en la app. Cancelación elimina UUID y todas las métricas asociadas en Firestore. El email en Firebase Auth se elimina por separado. |
-| **FastAPI sin estado** | FastAPI no guarda sesiones, no accede a Firestore y no registra el cuerpo de los requests. El historial que necesita para la tendencia lo envía el cliente en cada llamada. |
-| **OpenAI sin PII** | Ningún dato personal ni UUID llega a OpenAI. Solo métricas agregadas en texto plano. Confirmado en la práctica en el spike técnico (ver sección 10.1) — el payload de `/report/generate` no incluye `session_uuid` ni ningún otro identificador. |
+| **Acceso** | Ver «Datos de mi cuenta» y «Descargar mis datos»: una copia en JSON con los datos de cuenta y los resultados disponibles. |
+| **Rectificación** | «Corregir mi nombre» desde la misma pantalla. Para otros datos se usa la solicitud al equipo de privacidad. |
+| **Cancelación** | Dos niveles. **Borrar mi historial y conservar mi cuenta:** elimina las sesiones del perfil. **Eliminar mi cuenta y mis datos:** elimina cuenta, vínculos y datos del perfil; pide confirmar la contraseña; es irreversible y requiere conexión. Si falla a medias, queda una eliminación pendiente que se puede reanudar. |
+| **Oposición** | «Retirar mi consentimiento»: se deja de guardar resultados, se retira el acceso del cuidador al resumen y, para volver a registrar prácticas, hay que autorizar de nuevo. Es reversible. |
+| **Otras solicitudes** | «Contactar al equipo de privacidad»: la app prepara un correo con la solicitud (acceso, rectificación u otra) para que la persona lo envíe; no incluye contraseñas ni códigos QR. |
+
+Además: política de privacidad y «Ayuda y soporte» con preguntas frecuentes sobre qué datos se guardan, qué ve un cuidador, cómo dejar de compartir, qué recibe OpenAI y qué ocurre al compartir un PDF.
+
+> **Plazo y confirmación.** La eliminación de cuenta se confirma reingresando la contraseña dentro de la app; no hay correo de confirmación. El plazo de respuesta que se declara a las personas para atender solicitudes ARCO es de 30 días corridos. La Ley 21.719 fue postergada por la Ley 21.855 (publicada el 23-11-2026) y entra en vigencia el 15-10-2027; hasta entonces el proyecto aplica sus principios como buena práctica, no como obligación vigente.
 
 ---
 
-## 7. Estructura de datos — Firestore
+# F11 — DESVINCULACIÓN
 
-Todo juego guarda su sesión en Firestore, dentro del perfil cognitivo anónimo. No hay uso sin registro de métricas.
+| # | Quién | Pantalla | Comportamiento |
+| --- | --- | --- | --- |
+| 1 | Adulto mayor | **Desvincular cuidador** | Desde la pantalla de vínculo, o al volver al modo personal (F3). |
+| 2 | Adulto mayor | **Confirmación** | Aviso de que el cuidador dejará de ver su actividad. |
+| 3 | Efecto | **Revocación** | El cuidador pierde el acceso. Los datos de la persona permanecen en su cuenta. |
+| 4 | Cuidador | **Aviso** | Recibe «Vínculo finalizado» y vuelve al estado sin vínculo. |
 
-| | |
+El cuidador también puede terminar el vínculo desde su configuración («¿Dejar de ser cuidador?»). Se avisa al familiar y, si más adelante quiere volver, puede mostrarle un código nuevo. Si no se puede confirmar la desvinculación por falta de conexión, el vínculo no se da por terminado.
+
+---
+
+# RESPONSABLES
+
+| Responsable | Flujos |
 | --- | --- |
-| **users/{uid}** | Perfil básico: displayName, createdAt, consentGiven, consentDate, currentMode (0 = aún no elige; 2 o 3). Sin métricas. Sin UUID cognitivo. |
-| **cognitive_profiles/{uuid}** | Perfil cognitivo anónimo: uuid (generado local), deviceId, createdAt, activeMode. Sin nombre ni email. |
-| **cognitive_profiles/{uuid}/sessions/{sessionId}** | Métricas por sesión: uuid, domain, gameType, nivel, startTime, endTime, metrics{}, scoreSesion (ausente si la sesión aún no se analizó). Sin identidad. |
-| **caregiver_links/{linkId}** | Vínculo: adultUUID, caregiverUID, linkedAt, status. Iniciado solo por adulto mayor. |
-| **alerts/{alertId}** | Señales para cuidador: uuid, type, level, generatedAt, message. Sin datos crudos de sesión. La notificación push solo se emite con señal ROJO en dos evaluaciones consecutivas de días distintos (SCORING.md §4.4). Hoy nadie puede crear alertas (`create: false`); falta decidir qué componente con credenciales de servidor las escribe, antes de F9. |
-
-> **Nota (sept. 2026):** `caregiver_links` y una futura colección `caregiver_invites` quedan con reglas de seguridad bloqueadas (`allow read, write: if false`) hasta resolver el diseño completo de F8 en Sprint 3.
-
-> **Consulta de historial:** la lectura de sesiones por dominio y ventana de fechas requiere un índice compuesto en la colección `sessions` (campos `domain` y `startTime`). Ya está creado en el proyecto `duocauroracare`; si se recrea el proyecto, Firestore mostrará un enlace para crearlo con un clic.
-
-### 7.1 Reglas de seguridad Firestore vigentes (publicadas el 11 de octubre de 2026)
-
-```
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-
-    match /users/{uid} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
-    }
-
-    match /cognitive_profiles/{uuid} {
-      allow get, create, update, delete: if request.auth != null;
-      allow list: if false;
-
-      match /sessions/{sessionId} {
-        allow read, delete: if request.auth != null;
-        allow create: if request.auth != null
-                      && request.resource.data.uuid == uuid;
-        allow update: if request.auth != null
-                      && resource.data.uuid == uuid
-                      && request.resource.data.uuid == uuid;
-      }
-    }
-
-    match /alerts/{alertId} {
-      allow read: if request.auth != null
-                  && resource.data.caregiverUID == request.auth.uid;
-      allow create, update, delete: if false;
-    }
-
-    // BLOQUEADAS - pendiente de diseño para Sprint 3 (F8 - Vínculo QR)
-    match /caregiver_links/{linkId} {
-      allow read, write: if false;
-    }
-
-    match /caregiver_invites/{inviteId} {
-      allow read, write: if false;
-    }
-
-    match /{document=**} {
-      allow read, write: if false;
-    }
-  }
-}
-```
-
-**Cómo se protegen las sesiones.** El token de Firebase Auth no lleva ningún dato del UUID (la identidad y el comportamiento están separados a propósito), así que las reglas no pueden verificar a quién pertenece cada sesión. La protección es que el UUID actúa como llave: es un UUID v4 aleatorio que no sale del dispositivo, nadie puede listar los perfiles y las sesiones solo se alcanzan conociendo la ruta. Limitación: quien conozca un UUID y tenga sesión iniciada puede leer y modificar esas sesiones. Por eso el diseño de F8 debe entregar al cuidador solo señales, nunca el UUID. Pendientes: activar App Check y versionar estas reglas en el repo (`firestore.rules`) para que los cambios pasen por PR.
+| **Benjamín Valle** | F1, F2, F3, F4 (Memoria), F5 y F6 |
+| **Eduardo Villanueva** | F4 (Atención), F7, F8 (cuidador) y F9 |
+| **Daniela Castillo** | F4 (Motricidad, base común y analizador), F8 (arquitectura y seguridad), F10 y F11 |
 
 ---
 
-## 8. Backend — FastAPI
+# HISTORIAL DE VERSIONES
 
-### 8.1 Endpoints MVP
+| Versión | Fecha | Cambios |
+| --- | --- | --- |
+| v1.0 | Agosto 2026 | Versión inicial. |
+| v1.1 | Octubre 2026 | Se elimina el Modo 1; F4 rehecho con 9 juegos; Motricidad en lugar de Praxias; regla de push tras dos ROJO. |
+| v2.0 | Diciembre 2026 | Alineado con la aplicación publicada: 15 juegos, selección de rol, desafío del día, reporte PDF, avisos, vínculo QR real, ARCO desde Mis datos y privacidad, desvinculación por ambas partes. Se retira la verificación de correo. |
 
-| | |
-| --- | --- |
-| **POST /session/analyze** | Recibe las métricas de la sesión (ya traducidas a los componentes del dominio), el nivel y el historial de 28 días del dominio. Aplica scoring local y retorna el score de la sesión, la sugerencia de avance de nivel y la señal de tendencia. Sin estado. |
-| **POST /report/generate** | Recibe scoring calculado, llama a OpenAI, retorna texto interpretable del reporte para PDF. |
-| **GET /health** | Health check. Flutter verifica conexión antes de cada análisis. |
-
-### 8.2 Flujo de análisis
-
-1. Flutter captura métricas de sesión según el juego y las traduce a los componentes comunes del dominio (SCORING.md §2)
-2. Flutter envía a FastAPI las métricas, el nivel y el historial de 28 días del dominio — solo UUID de sesión, nunca nombre ni email
-3. Scoring local calcula el score y la señal — algoritmo definido en SCORING.md — sin IA externa
-4. FastAPI devuelve el score y la señal; Flutter guarda el score en la sesión para usarlo como historial en la próxima llamada
-5. Si se solicita reporte — FastAPI llama a OpenAI con métricas agregadas en texto plano
-6. OpenAI retorna texto interpretable — FastAPI lo devuelve a Flutter para generar el PDF local
-
-FastAPI no guarda sesiones ni consulta Firestore. Si no hay conexión, la sesión se guarda con las métricas crudas y el score pendiente, y se analiza cuando vuelva la conexión (el reintento automático queda para v1.1).
-
-> 📌 **Decisión de arquitectura aprobada — no revertir**
-> OpenAI es una herramienta de redacción, no el cerebro analítico. El scoring cognitivo es 100% local y auditable en SCORING.md. Esta decisión fue revisada y aprobada formalmente, y validada en la práctica mediante el spike técnico (sección 10.1). Cambiarla requiere justificación documentada y aprobación de Daniela.
-
----
-
-## 9. Equipo y división de trabajo
-
-| | |
-| --- | --- |
-| **Daniela Castillo (Líder técnica)** | Arquitectura completa · Capas core, data y domain · Backend FastAPI · Firebase rules · Privacy by Design · Revisión de PRs en capas críticas · Decisiones de privacidad · Coordinación con Municipalidad de Huechuraba (DIDECO) |
-| **Benjamín Valle** | Presentación — módulo adulto mayor: onboarding, selección de modo, juegos cognitivos, respiración guiada, pantallas de progreso personal, widgets accesibles |
-| **Eduardo Villanueva** | Presentación — módulo cuidador: dashboard de señales, vínculo QR, alertas, reporte exportable, flujo ARCO |
-
-> 📋 **Reglas de trabajo en equipo**
-> 1. Nunca hacer push directo a main — siempre rama + PR.
-> 2. Cada PR requiere revisión de al menos una compañera.
-> 3. Cambios en capas data/ o domain/ requieren revisión de Daniela.
-> 4. Cambios en reglas de Firestore o en arquitectura de privacidad requieren aprobación de Daniela.
-> 5. Documentar cada decisión importante en este archivo — versionar con fecha.
-
-Ver también `Flujo_Trabajo_Git_AuroraCare.md` para el detalle paso a paso del flujo de ramas y Pull Requests.
-
----
-
-## 10. Spike técnico — Semana 1 (22 agosto)
-
-Antes de construir cualquier pantalla, validar que la integración completa funciona. Criterio de éxito: una pantalla Flutter muestra texto generado por OpenAI a través de FastAPI, usando métricas de prueba anonimizadas.
-
-- **Paso 1** — Flutter: botón que llama a GET /health y muestra 'OK' en pantalla
-- **Paso 2** — FastAPI POST /session/analyze: recibe JSON de prueba, retorna scoring calculado
-- **Paso 3** — FastAPI POST /report/generate: recibe scoring, llama a OpenAI, retorna texto
-- **Paso 4** — Flutter muestra el texto retornado en pantalla — fin del spike
-
-> 🚨 **Plan B — si el spike falla en semana 1**
-> Si FastAPI + OpenAI no funciona en 5 días: eliminar OpenAI del MVP y generar el texto del reporte con plantillas locales en Flutter. El scoring cognitivo no cambia — solo el formato del reporte cambia de texto generado por IA a texto de plantilla fija. Esta decisión debe tomarse antes del domingo 27 de agosto, no después.
-
-### 10.1 Resultado del spike — Validado ✅
-
-**Fecha de validación:** 4 de septiembre de 2026
-
-El spike técnico se ejecutó y validó exitosamente, cumpliendo el criterio de éxito definido arriba: una pantalla Flutter mostró texto generado por OpenAI a través de FastAPI, usando métricas de prueba anonimizadas.
-
-**No fue necesario activar el Plan B** (plantillas locales) — la integración Flutter → FastAPI → OpenAI funcionó de punta a punta.
-
-| Paso | Resultado |
-| --- | --- |
-| 1. `GET /health` | OK — FastAPI responde correctamente |
-| 2. `POST /session/analyze` | OK — scoring simplificado de prueba calculado y devuelto |
-| 3. `POST /report/generate` | OK — modelo `gpt-5.6-luna` generó texto de reporte respetando todas las reglas de lenguaje (sin palabras prohibidas, con disclaimer médico, bajo 150 palabras) |
-| 4. Flutter muestra el texto en pantalla | OK — confirmado visualmente en emulador Android (Medium_Phone_API_36.1) |
-
-**Nota de arquitectura confirmada en la práctica:** el emulador Android no resuelve `localhost`/`127.0.0.1` hacia la máquina host — requiere la dirección especial `10.0.2.2`. Esto queda documentado en el código (`lib/main.dart`, constante `baseUrl` en la versión del spike) para que el equipo no repita el mismo diagnóstico. Si en el futuro se prueba en un dispositivo físico (USB o WiFi), esta dirección debe cambiar a la IP real de la máquina host en la red local.
-
-**Nota de proceso (sept. 2026):** tras validar el spike, la pantalla de prueba (`SpikeScreen`) fue reemplazada por la estructura real de capas (ver sección 4.1). El código del spike queda disponible en el historial de git de la rama `main`/`develop` si se necesita consultar, pero no se mantiene como pantalla activa — su propósito (validar la integración) ya se cumplió y quedó documentado aquí.
-
-**Próximo paso:** con el spike validado, el desarrollo continúa con la estructura de carpetas por capas (sección 4) y la integración de Firebase para los flujos F1-F2 (registro y login del adulto mayor).
-
----
-
-## 11. Estándares de código y accesibilidad
-
-| | |
-| --- | --- |
-| **Lenguaje** | Dart (Flutter) + Python (FastAPI). Comentarios de lógica de negocio en español, código en inglés. |
-| **Nombrado** | camelCase para variables/funciones · PascalCase para clases · snake_case para archivos. |
-| **Estado** | Riverpod exclusivamente. No usar setState() fuera de widgets simples sin lógica de negocio. |
-| **Commits** | Convención: feat: / fix: / docs: / refactor: / test:  Ejemplo: feat: agregar juego memorice |
-| **Ramas** | main (producción) · develop (integración) · feature/nombre-feature (desarrollo) |
-| **Fuente mínima** | 18sp en todo texto visible. Títulos 22sp mínimo. |
-| **Contraste** | Mínimo 4.5:1 para texto normal. 3:1 para texto grande. Verificar con herramienta antes de PR. |
-| **Botones** | Área táctil mínima 48x48dp. Texto de botón descriptivo — nunca solo un ícono sin label. |
-| **Lenguaje UX** | Sin tecnicismos. Sin anglicismos. Texto en español claro, frases cortas, verbos en infinitivo. |
-| **Rendimiento** | Optimizar assets para gama media-baja. Probar en dispositivo físico real, no solo emulador. |
-
----
-
-## 12. Registro de decisiones
-
-### Sprint 3 (5 de octubre de 2026)
-
-1. **Alcance de juegos:** el MVP incluye 9 juegos (3 por dominio) con **un score por dominio**. Los tres juegos de un dominio comparten componentes y pesos (SCORING.md v1.1 §2).
-2. **Nombre del tercer dominio:** en la interfaz se muestra **Motricidad**, porque "praxias" no es un término conocido por los adultos mayores. La clave interna (API, Firestore, SCORING.md) sigue siendo `praxias`. El reporte para el médico puede mostrar "Motricidad (praxias)".
-3. **Niveles:** la persona elige Fácil, Intermedio o Avanzado antes de cada juego. El avance de nivel es una sugerencia, no un bloqueo. La dificultad no se adapta en tiempo real.
-4. **Tendencia:** se calcula por dominio y nivel, y mide el cambio estimado en la ventana de 28 días. La señal del dominio es la del nivel con más sesiones en la ventana; con menos de 5 sesiones en ese nivel la señal es GRIS.
-5. **Alertas:** la notificación push al cuidador exige señal ROJO en dos evaluaciones consecutivas de días distintos. Los umbrales de las señales son provisorios y se calibran con la sesión con usuarios (SCRUM-29).
-6. **Historial:** FastAPI no tiene estado. El cliente envía en cada request las sesiones de los últimos 28 días del dominio, con su score ya calculado. FastAPI no guarda ni registra el cuerpo del request.
-7. **Correcciones a SCORING:** la fórmula de normalización pasa a `(peor − observado) / (peor − mejor) × 100` (el ejemplo de v1.0 daba 65,8 y el resultado correcto es 55,8) y se elimina la "línea base", que estaba definida pero no intervenía en ningún cálculo.
-
-### Reunión de equipo (6 de octubre de 2026) y base de juego (11 de octubre de 2026)
-
-8. **Se elimina el Modo 1 (estimulación libre):** no genera datos trazables ni aporta al seguimiento, que es el propósito del producto. Quedan dos modos: Seguimiento personal (valor interno 2) y Con cuidador (valor interno 3). Todo juego guarda sesión y requiere consentimiento de métricas explícito antes de la primera sesión. `currentMode` vale 0 hasta que la persona elige.
-9. **Las sesiones pasan a `cognitive_profiles/{uuid}/sessions`:** el token de Firebase Auth no puede llevar el UUID sin romper la separación entre identidad y comportamiento, así que las reglas de la colección `sessions` de primer nivel nunca permitían leer el historial. Con la subcolección, el UUID funciona como llave de acceso. Reglas publicadas el 11 de octubre de 2026 (§7.1). Pendientes: App Check y versionar las reglas en el repo.
-
-### Flujos de usuario v1.1 (12 de octubre de 2026)
-
-10. **Cancelación de cuenta, borrado desde la app (MVP):** Firestore no elimina subcolecciones al borrar el documento padre, así que la app borra explícitamente, en este orden: reautenticación; marca `deletionPending` en `users/{uid}` (que no contiene el UUID); sesiones por lotes de hasta 500; `cognitive_profiles/{uuid}`; `users/{uid}`; y al final la cuenta de Firebase Auth. Mientras la cuenta exista, la app retoma un borrado interrumpido. Se descartaron por ahora la función en la nube (exige plan Blaze) y un endpoint en FastAPI (contradice "sin estado" y obliga a guardar una credencial de administrador). Límite conocido: las reglas bloquean que la app borre `alerts` y `caregiver_links`, así que ese borrado, junto con las alertas, pasa a un componente con credenciales de servidor. Se decide en conjunto con quién escribe las alertas, antes de F9.
-11. **Consentimiento de métricas obligatorio para jugar, y Oposición (ARCO) como retiro de ese consentimiento:** coherente con la decisión 8, no existe uso de los juegos sin registro de métricas. El consentimiento se guarda en `users/{uid}` (`consentGiven`, `consentDate`) y se exige en la entrada común de todos los juegos (`GameLevelScreen`): si no está dado, se muestra la pantalla de consentimiento (F4 paso 0) y, si la persona elige "Ahora no", los juegos siguen cerrados (la Respiración guiada no depende de él). Retirar el consentimiento (Oposición) lo deja en falso sin eliminar la cuenta, con opción de borrar el historial, y es reversible. El aviso médico (F1 paso 4) es un campo distinto, `disclaimerAcceptedAt`, y no equivale al consentimiento de métricas.
-
----
-
-AuroraCare · ARCHITECTURE.md v2.4 · Octubre 2026 · Daniela Castillo, Benjamín Valle, Eduardo Villanueva · Duoc UC
-Actualización F8 (noviembre de 2026): el protocolo vigente del QR se describe
-en README, sección «Invitaciones QR reales». Los vínculos contienen `adultUID`
-y `caregiverUID` de autenticación, no `adultUUID` cognitivo. La generación y
-el escaneo se conectan por un token opaco, con caducidad y uso único validados
-en servidor. Esto no autoriza leer sesiones ni almacena una asociación
-cuenta-perfil cognitivo en la nube. Los bloques históricos de reglas anteriores
-no deben publicarse: la fuente versionada es `firestore.rules`.
+*AuroraCare · USER_FLOWS.md v2.0 · Diciembre 2026 · Daniela Castillo, Benjamín Valle, Eduardo Villanueva — Duoc UC*
